@@ -8,7 +8,7 @@
 Proctovision is a **full-stack web-based online examination and proctoring system** designed to conduct **secure, monitored, and controlled online exams**.  
 The system focuses on **exam integrity**, **real-time activity monitoring**, and **role-based management**, closely simulating real-world examination environments.
 
-This project was developed as a **Final Year MCA Project**, emphasizing **clean architecture, backend security, and scalability**.
+
 
 ---
 
